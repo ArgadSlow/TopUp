@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>TokoAF</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            color: #00ffd5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+        }
+
+        .card h3 {
+            color: #ffd700;
+        }
+
+        .card p {
+            font-size: 18px;
+        }
+
+        .card button {
+            background: #00ffd5;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .card button:hover {
+            background: #00c2a8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0,0,0,0.5);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TOP UP DIAMOND FREE FIRE</h1>
+    <p>Aman • Cepat • Terpercaya</p>
+</header>
+
+<div class="container">
+    <h2>Pilih Diamond</h2>
+
+    <div class="produk">
+        <div class="card">
+            <h3>70 Diamond</h3>
+            <p>Rp 10.000</p>
+            <button onclick="pesan('70 Diamond')">Beli</button>
+        </div>
+
+        <div class="card">
+            <h3>150 Diamond</h3>
+            <p>Rp 22.000</p>
+            <button onclick="pesan('150 Diamond')">Beli</button>
+        </div>
+
+        <div class="card">
+            <h3>5 Diamond</h3>
+            <p>Rp 1.000</p>
+            <button onclick="pesan('5 Diamond')">Beli</button>
+        </div>
+
+        <div class="card">
+            <h3>100 Diamond</h3>
+            <p>Rp 17.000</p>
+            <button onclick="pesan('100 Diamond')">Beli</button>
+        </div>
+
+        <div class="card">
+            <h3>140 Diamond</h3>
+            <p>Rp 20.000</p>
+            <button onclick="pesan('140 Diamond')">Beli</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Jual Diamond FF | Hubungi WhatsApp</p>
+</footer>
+
+<script>
+    function pesan(paket) {
+        let nomorWA = "6285137081501"; // GANTI nomor WA kamu
+        let pesan = `Halo kak, saya mau beli ${paket} Diamond Free Fire`;
+        let url = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+        window.open(url, "_blank");
+    }
+</script>
+
+</body>
+</html>
